@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- =============================================
+       JAAHNVI PACHAURI — PORTFOLIO
+       index.html  |  Links: style.css + script.js
+  ============================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Jaahnvi Pachauri — CSE (AI & ML) Undergraduate Portfolio. Developer, AI Enthusiast, Hackathon Competitor."/>
+  <title>Jaahnvi Pachauri — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Portfolio Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">JP<span>.</span></a>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger (mobile) -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+
+    <!-- Animated Background -->
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content container">
+
+      <!-- Text Content -->
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Open to Internships &amp; Opportunities
+        </div>
+
+        <h1 class="hero-name">
+          Jaahnvi<br/>
+          <span class="highlight">Pachauri</span>
+        </h1>
+
+        <!-- Typewriter subtitle -->
+        <div class="hero-typewriter">
+          <span id="typewriter-text"></span><span class="cursor"></span>
+        </div>
+
+        <p class="hero-desc">
+          Enthusiastic CSE (AI &amp; ML) undergraduate with a keen interest in
+          building intelligent systems and solving real-world problems using
+          technology. Continuously exploring new tools and frameworks to push
+          the boundaries of what's possible.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-code"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+        </div>
+
+        <!-- Social icons -->
+        <div class="hero-socials">
+          <a href="https://github.com/jaahnviipachauri" target="_blank" class="social-icon" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/jaahnvi-pachauri-679990375/" target="_blank" class="social-icon" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:pachaurijaahnvi2006@gmail.com" class="social-icon" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+919455511973" class="social-icon" title="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Image -->
+      <div class="hero-avatar">
+        <div class="avatar-wrap">
+          <div class="avatar-ring"></div>
+          <div class="avatar-inner">
+            <img src="image1.PNG" alt="Jaahnvi Pachauri">
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /hero-content -->
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </section><!-- /hero -->
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about">
+    <div class="container">
+
+      <div class="section-label reveal">About Me</div>
+      <h2 class="section-title reveal">Passionate Builder &<br/>AI Enthusiast</h2>
+
+      <div class="about-grid">
+
+        <!-- Left: Bio + Stats -->
+        <div class="reveal-left">
+          <div class="about-text">
+            <p>
+              I'm a first-year
+              <strong style="color:var(--accent)">Computer Science (AI &amp; ML)</strong>
+              undergraduate at Vellore Institute of Technology, Chennai —
+              deeply passionate about building intelligent systems that create
+              real-world impact.
+            </p>
+            <p>
+              My journey in tech started with curiosity and has grown into a
+              drive to solve complex problems at the intersection of software
+              engineering and artificial intelligence. I enjoy taking ideas
+              from concept to working prototype.
+            </p>
+            <p>
+              Beyond academics, I've competed in national-level hackathons,
+              explored cybersecurity through CTF challenges, and conducted
+              research in chemistry — a testament to my interdisciplinary
+              curiosity.
+            </p>
+          </div>
+
+          <!-- Stats grid -->
+          <div class="about-stats stagger">
+            <div class="stat-card">
+              <div class="stat-num">97%</div>
+              <div class="stat-label">High School Score</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">3rd</div>
+              <div class="stat-label">AI Hackathon Rank</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">AI</div>
+              <div class="stat-label">Primary Focus Area</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interests -->
+        <div class="about-interests stagger reveal-right">
+          <div class="interest-item">
+            <div class="interest-icon teal"><i class="fas fa-brain"></i></div>
+            <div>
+              <div class="interest-title">Artificial Intelligence &amp; ML</div>
+              <div class="interest-desc">
+                Building intelligent systems that learn, adapt, and solve
+                problems autonomously — from data preprocessing to model
+                deployment.
+              </div>
+            </div>
+          </div>
+          <div class="interest-item">
+            <div class="interest-icon blue"><i class="fas fa-globe"></i></div>
+            <div>
+              <div class="interest-title">Real-World Problem Solving</div>
+              <div class="interest-desc">
+                Applying technology to address climate change, clean energy,
+                and urban challenges that affect millions of lives.
+              </div>
+            </div>
+          </div>
+          <div class="interest-item">
+            <div class="interest-icon purple"><i class="fas fa-shield-halved"></i></div>
+            <div>
+              <div class="interest-title">Cybersecurity &amp; CTFs</div>
+              <div class="interest-desc">
+                Exploring offensive and defensive security through Capture The
+                Flag competitions — sharpening analytical thinking.
+              </div>
+            </div>
+          </div>
+          <div class="interest-item">
+            <div class="interest-icon orange"><i class="fas fa-lightbulb"></i></div>
+            <div>
+              <div class="interest-title">Innovation &amp; Research</div>
+              <div class="interest-desc">
+                From uranium extraction research in chemistry to AI hackathons
+                — always exploring what's next at the frontier of knowledge.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /about-grid -->
+    </div>
+  </section><!-- /about -->
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education">
+    <div class="container">
+
+      <div class="section-label reveal">Education</div>
+      <h2 class="section-title reveal">Academic Journey</h2>
+      <p class="section-subtitle reveal">
+        Building a strong foundation across science, mathematics, and computer
+        engineering.
+      </p>
+
+      <div class="edu-timeline">
+
+        <!-- VIT -->
+        <div class="edu-item reveal">
+          <div class="edu-card">
+            <span class="edu-period">July 2025 — Present</span>
+            <div class="edu-school">Vellore Institute of Technology</div>
+            <div class="edu-degree">
+              B.Tech in Computer Science Engineering (AI &amp; ML)
+            </div>
+            <div class="edu-meta">
+              <span class="edu-tag">
+                <i class="fas fa-map-marker-alt"></i> Chennai, India
+              </span>
+              <span class="edu-tag">
+                <i class="fas fa-graduation-cap"></i> Undergraduate
+              </span>
+              <span class="edu-score">🎓 Pursuing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Intermediate -->
+        <div class="edu-item reveal">
+          <div class="edu-card">
+            <span class="edu-period">Intermediate</span>
+            <div class="edu-school">Dr Virendra Swarup Education Centre</div>
+            <div class="edu-degree">Intermediate (Class XII)</div>
+            <div class="edu-meta">
+              <span class="edu-tag">
+                <i class="fas fa-map-marker-alt"></i> Kanpur, India
+              </span>
+              <span class="edu-score">📊 90%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- High School -->
+        <div class="edu-item reveal">
+          <div class="edu-card">
+            <span class="edu-period">High School</span>
+            <div class="edu-school">Dr Virendra Swarup Education Centre</div>
+            <div class="edu-degree">High School (Class X)</div>
+            <div class="edu-meta">
+              <span class="edu-tag">
+                <i class="fas fa-map-marker-alt"></i> Kanpur, India
+              </span>
+              <span class="edu-score">⭐ 97%</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /edu-timeline -->
+    </div>
+  </section><!-- /education -->
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <div class="container">
+
+      <div class="section-label reveal">Skills</div>
+      <h2 class="section-title reveal">Technical Arsenal</h2>
+      <p class="section-subtitle reveal">
+        A curated stack of languages, frameworks, and tools I use to build
+        and explore.
+      </p>
+
+      <div class="skills-grid">
+
+        <!-- Programming Languages -->
+        <div class="skills-group reveal-left">
+          <div class="skills-group-title">Programming Languages</div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot"></span>Python
+              </span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot"></span>Java
+              </span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="78"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot"></span>C++
+              </span>
+              <span class="skill-pct">72%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="72"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot"></span>C
+              </span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot"></span>JavaScript
+              </span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="65"></div>
+            </div>
+          </div>
+        </div><!-- /languages -->
+
+        <!-- Tools & Frameworks -->
+        <div class="skills-group reveal-right">
+          <div class="skills-group-title">Tools &amp; Frameworks</div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot" style="background:var(--accent2)"></span>NumPy
+              </span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"
+                style="background:linear-gradient(90deg,var(--accent2),var(--accent3))">
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot" style="background:var(--accent2)"></span>Pandas
+              </span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="78"
+                style="background:linear-gradient(90deg,var(--accent2),var(--accent3))">
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot" style="background:var(--accent2)"></span>HTML
+              </span>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="82"
+                style="background:linear-gradient(90deg,var(--accent2),var(--accent3))">
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">
+                <span class="skill-dot" style="background:var(--accent2)"></span>CSS
+              </span>
+              <span class="skill-pct">76%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="76"
+                style="background:linear-gradient(90deg,var(--accent2),var(--accent3))">
+              </div>
+            </div>
+          </div>
+
+          <!-- Also exploring -->
+          <div class="skills-group-title" style="margin-top:1.5rem">
+            Also Exploring
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="tech-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="tech-tag"><i class="fas fa-database"></i> SQL</span>
+            <span class="tech-tag"><i class="fab fa-linux"></i> Linux</span>
+            <span class="tech-tag"><i class="fas fa-shield-halved"></i> CTF</span>
+          </div>
+        </div><!-- /tools -->
+
+      </div><!-- /skills-grid -->
+    </div>
+  </section><!-- /skills -->
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-label reveal">Projects</div>
+      <h2 class="section-title reveal">What I've Built</h2>
+      <p class="section-subtitle reveal">
+        Real-world projects that blend AI, sustainability, and innovation.
+      </p>
+
+      <div class="projects-grid stagger">
+
+        <!-- Project 1: Solar-Smart -->
+        <div class="project-card">
+          <div class="project-icon solar">
+            <i class="fas fa-solar-panel"></i>
+          </div>
+          <div class="project-title">Solar-Smart Dashboard</div>
+          <div class="project-desc">
+            Developed a solar smart charging port for electric vehicles that
+            detects optimal sunlight angles, automatically adjusts its
+            orientation using servo control, and maximizes solar energy
+            harvesting for EV charging efficiency.
+          </div>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">IoT</span>
+            <span class="project-tag">Renewable Energy</span>
+            <span class="project-tag">Automation</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Urban Heat Island -->
+        <div class="project-card">
+          <div class="project-icon heat">
+            <i class="fas fa-temperature-high"></i>
+          </div>
+          <div class="project-title">Urban Heat Island Detector</div>
+          <div class="project-desc">
+            A climate-focused AI project from the Yuva-AI Hackathon. Analyzes
+            real-time pollution and environmental parameters of a city, then
+            estimates the number of trees required to neutralize urban heat
+            island effects.
+          </div>
+          <div class="project-tags">
+            <span class="project-tag">AI / ML</span>
+            <span class="project-tag">Climate Tech</span>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Data Analysis</span>
+          </div>
+          <a href="https://github.com/jaahnviipachauri/hackathon_yuva-AI"
+             target="_blank" class="project-link">
+            <i class="fab fa-github"></i> View on GitHub
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section><!-- /projects -->
+
+  <!-- ===================== ACHIEVEMENTS ===================== -->
+  <section id="achievements">
+    <div class="container">
+
+      <div class="section-label reveal">Achievements</div>
+      <h2 class="section-title reveal">Milestones &amp; Recognition</h2>
+      <p class="section-subtitle reveal">
+        Awards, research, and certifications that define my journey so far.
+      </p>
+
+      <div class="achievements-grid stagger">
+
+        <div class="achievement-card">
+          <div class="achievement-icon gold">
+            <i class="fas fa-flask"></i>
+          </div>
+          <div class="achievement-title">Research in Chemistry</div>
+          <div class="achievement-desc">
+            Conducted in-depth research in the field of uranium extraction,
+            exploring chemical separation techniques and contributing to
+            academic understanding of nuclear chemistry.
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon silver">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="achievement-title">3rd Place — Yuva AI Hackathon</div>
+          <div class="achievement-desc">
+            Secured 3rd position nationally in the Yuva AI Hackathon during
+            the first year of college — competing against senior teams with
+            the Urban Heat Island Detector project.
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon green">
+            <i class="fas fa-shield-halved"></i>
+          </div>
+          <div class="achievement-title">CTF Certifications</div>
+          <div class="achievement-desc">
+            Earned multiple certifications in Capture The Flag (CTF)
+            competitions, demonstrating skills in cybersecurity, reverse
+            engineering, and ethical hacking.
+          </div>
+        </div>
+
+      </div><!-- /achievements-grid -->
+    </div>
+  </section><!-- /achievements -->
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="container">
+
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <p class="section-subtitle reveal">
+        Whether it's an internship, hackathon collaboration, or just a great
+        conversation about AI — I'm all in.
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info reveal-left">
+
+          <a href="mailto:pachaurijaahnvi2006@gmail.com" class="contact-card">
+            <div class="contact-icon email">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">pachaurijaahnvi2006@gmail.com</div>
+            </div>
+          </a>
+
+          <a href="tel:+919455511973" class="contact-card">
+            <div class="contact-icon phone">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <div class="contact-value">+91 94555 11973</div>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/jaahnvi-pachauri-679990375/"
+             target="_blank" class="contact-card">
+            <div class="contact-icon linkedin">
+              <i class="fab fa-linkedin-in"></i>
+            </div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-value">jaahnvi-pachauri-679990375</div>
+            </div>
+          </a>
+
+          <a href="https://github.com/jaahnviipachauri"
+             target="_blank" class="contact-card">
+            <div class="contact-icon github">
+              <i class="fab fa-github"></i>
+            </div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">jaahnviipachauri</div>
+            </div>
+          </a>
+
+        </div><!-- /contact-info -->
+
+        <!-- Contact Form -->
+        <div class="contact-form reveal-right">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-input"
+                     placeholder="Your name" id="f-name"/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-input"
+                     placeholder="your@email.com" id="f-email"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-input"
+                   placeholder="Internship inquiry / Collaboration..." id="f-subject"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-textarea"
+                      placeholder="Tell me about your project or opportunity..."
+                      id="f-message"></textarea>
+          </div>
+          <button class="btn btn-primary"
+                  onclick="sendMessage()"
+                  style="align-self:flex-start">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </div><!-- /contact-form -->
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section><!-- /contact -->
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-logo">Jaahnvi<span>.</span></div>
+    <div class="footer-socials">
+      <a href="https://github.com/jaahnviipachauri"
+         target="_blank" class="social-icon">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/jaahnvi-pachauri-679990375/"
+         target="_blank" class="social-icon">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="mailto:pachaurijaahnvi2006@gmail.com" class="social-icon">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="tel:+919455511973" class="social-icon">
+        <i class="fas fa-phone"></i>
+      </a>
+    </div>
+    <p class="footer-copy">
+      Crafted with <span>♥</span> by Jaahnvi Pachauri ·
+      CSE (AI &amp; ML) · VIT Chennai
+    </p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span>Message sent! I'll get back to you soon.</span>
+  </div>
+
+  <!-- Portfolio JavaScript (loaded last for performance) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
